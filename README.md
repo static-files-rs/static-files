@@ -6,7 +6,7 @@ Dual-licensed under `MIT` or the [UNLICENSE](http://unlicense.org/).
 
 ## Features
 
-- Embed static resources in executuble
+- Embed static resources in executable
 - Install dependencies with [npm](https://npmjs.org) package manager
 - Run custom `npm` run commands (such as [webpack](https://webpack.js.org/))
 - Support for npm-like package managers ([yarn](https://yarnpkg.com/))
@@ -90,3 +90,5 @@ Incompatible `static-files` API lines are represented explicitly in integration 
 - `actix-web-static-files` keeps its legacy `static-files-02` default for backwards compatibility and enables `static-files-03` optionally.
 - Adding support for a new incompatible `static-files` line is an additive optional feature. Changing the default line or removing a supported line is a breaking crate version change.
 - Framework API incompatibilities are handled by the integration crate version line (for example `static-files-axum` `0.8.x` for `axum` `0.8.x`).
+
+Each framework integration repository includes a self-contained runnable demo with `build.rs`, embedded assets, conditional request handling, and SPA fallback under `examples/demo`.
