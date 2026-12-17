@@ -70,16 +70,16 @@ Framework crates are versioned independently and track the framework line in the
 
 | Framework | Crate | Version line |
 |---|---|---|
-| [Actix Web 4](https://docs.rs/actix-web/4/actix_web/) | [`actix-web-static-files`](https://docs.rs/actix-web-static-files/) | `4.x` |
-| [Actix Web 4](https://docs.rs/actix-web/4/actix_web/) (reserved alias) | [`static-files-actix-web`](https://docs.rs/static-files-actix-web/) | `4.x` |
-| [Axum 0.8](https://docs.rs/axum/0.8/axum/) | [`static-files-axum`](https://docs.rs/static-files-axum/) | `0.8.x` |
-| [Rocket 0.5](https://docs.rs/rocket/0.5/rocket/) | [`static-files-rocket`](https://docs.rs/static-files-rocket/) | `0.5.x` |
-| [Tide 0.16](https://docs.rs/tide/0.16/tide/) | [`static-files-tide`](https://docs.rs/static-files-tide/) | `0.16.x` |
-| [Tower 0.5](https://docs.rs/tower/0.5/tower/) | [`static-files-tower`](https://docs.rs/static-files-tower/) | `0.5.x` |
-| [Warp 0.4](https://docs.rs/warp/0.4/warp/) | [`static-files-warp`](https://docs.rs/static-files-warp/) | `0.4.x` |
-| [Poem 3.1](https://docs.rs/poem/3.1/poem/) | [`static-files-poem`](https://docs.rs/static-files-poem/) | `3.1.x` |
-| [Salvo 1.3](https://docs.rs/salvo/1.3/salvo/) | [`static-files-salvo`](https://docs.rs/static-files-salvo/) | `1.3.x` |
-| [Ntex 4.13](https://docs.rs/ntex/4.13/ntex/) | [`static-files-ntex`](https://docs.rs/static-files-ntex/) | `4.13.x` |
+| [Actix Web 4](https://crates.io/crates/actix-web) | [`actix-web-static-files`](https://crates.io/crates/actix-web-static-files) | `4.x` |
+| [Actix Web 4](https://crates.io/crates/actix-web) (reserved alias) | [`static-files-actix-web`](https://crates.io/crates/static-files-actix-web) | `4.x` |
+| [Axum 0.8](https://crates.io/crates/axum) | [`static-files-axum`](https://crates.io/crates/static-files-axum) | `0.8.x` |
+| [Rocket 0.5](https://crates.io/crates/rocket) | [`static-files-rocket`](https://crates.io/crates/static-files-rocket) | `0.5.x` |
+| [Tide 0.16](https://crates.io/crates/tide) | [`static-files-tide`](https://crates.io/crates/static-files-tide) | `0.16.x` |
+| [Tower 0.5](https://crates.io/crates/tower) | [`static-files-tower`](https://crates.io/crates/static-files-tower) | `0.5.x` |
+| [Warp 0.4](https://crates.io/crates/warp) | [`static-files-warp`](https://crates.io/crates/static-files-warp) | `0.4.x` |
+| [Poem 3.1](https://crates.io/crates/poem) | [`static-files-poem`](https://crates.io/crates/static-files-poem) | `3.1.x` |
+| [Salvo 1.3](https://crates.io/crates/salvo) | [`static-files-salvo`](https://crates.io/crates/static-files-salvo) | `1.3.x` |
+| [Ntex 4.13](https://crates.io/crates/ntex) | [`static-files-ntex`](https://crates.io/crates/static-files-ntex) | `4.13.x` |
 
 ## Version compatibility
 
@@ -89,6 +89,6 @@ Incompatible `static-files` API lines are represented explicitly in integration 
 - New framework integrations default to `static-files-03`, with `static-files-02` available as an optional legacy feature (`--no-default-features --features static-files-02`).
 - `actix-web-static-files` keeps its legacy `static-files-02` default for backwards compatibility and enables `static-files-03` optionally.
 - Adding support for a new incompatible `static-files` line is an additive optional feature. Changing the default line or removing a supported line is a breaking crate version change.
-- Framework API incompatibilities are handled by the integration crate version line (for example [`static-files-axum`](https://docs.rs/static-files-axum/) `0.8.x` for [`axum`](https://docs.rs/axum/0.8/axum/) `0.8.x`).
+- Framework API incompatibilities are handled by the integration crate version line (for example [`static-files-axum`](https://crates.io/crates/static-files-axum) `0.8.x` for [`axum`](https://crates.io/crates/axum) `0.8.x`).
 
 Each framework integration repository includes a self-contained runnable demo with `build.rs`, embedded assets, conditional request handling, and SPA fallback under `examples/demo`.
