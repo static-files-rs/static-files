@@ -34,7 +34,7 @@ pub(crate) const DEFAULT_VARIABLE_NAME: &str = "r";
 /// Result saved in `generated_filename` and function named as `fn_name`.
 ///
 /// in `build.rs`:
-/// ```rust
+/// ```rust, no_run
 /// use std::{env, path::Path};
 /// use static_files::resource::generate_resources;
 ///
@@ -81,7 +81,7 @@ pub fn generate_resources<P: AsRef<Path>, G: AsRef<Path>>(
 /// Result saved in `generated_filename` as anonymous block which returns `HashMap<&'static str, Resource>`.
 ///
 /// in `build.rs`:
-/// ```rust
+/// ```rust, no_run
 ///
 /// use std::{env, path::Path};
 /// use static_files::resource::generate_resources_mapping;

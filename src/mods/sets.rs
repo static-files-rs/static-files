@@ -58,7 +58,7 @@ impl SetSplitStrategie for SplitByCount {
 /// the parent directory for the module.
 ///
 /// in `build.rs`:
-/// ```rust
+/// ```rust, no_run
 ///
 /// use std::{env, path::Path};
 /// use static_files::sets::{generate_resources_sets, SplitByCount};

@@ -7,7 +7,7 @@ use super::sets::{generate_resources_sets, SplitByCount};
 
 /// Generate resources for `resource_dir`.
 ///
-/// ```rust
+/// ```rust, no_run
 /// // Generate resources for ./tests dir with file name generated.rs
 /// // stored in path defined by OUT_DIR environment variable.
 /// // Function name is 'generate'
